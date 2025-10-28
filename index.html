@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mecânica Mamanguape - Guia de Oficinas e Serviços</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0A4A7D",
+              "background-light": "#F5F7FA",
+              "background-dark": "#111a22",
+              "accent": "#FFC107",
+              "text-light": "#212529",
+              "text-dark": "#E5E7EB",
+              "card-light": "#FFFFFF",
+              "card-dark": "#233648",
+              "chip-light": "#E9ECEF",
+              "chip-dark": "#233648",
+              "subtle-light": "#6C757D",
+              "subtle-dark": "#92adc9",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "0.5rem",
+                "lg": "0.75rem",
+                "xl": "1rem",
+                "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<header class="sticky top-0 z-50 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 justify-between backdrop-blur-sm">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1">Mecânica Mamanguape</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-text-light dark:text-text-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-3xl">account_circle</span>
+</button>
+</div>
+</header>
+<main class="flex-grow pb-28">
+<h1 class="text-text-light dark:text-text-dark tracking-tight text-[32px] font-bold leading-tight px-4 text-left pb-3 pt-4">Guia de Oficinas e Serviços</h1>
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full shadow-sm">
+<div class="text-subtle-light dark:text-subtle-dark flex border-r-0 bg-card-light dark:bg-card-dark items-center justify-center pl-4 rounded-l-lg">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-card-light dark:bg-card-dark h-full placeholder:text-subtle-light placeholder:dark:text-subtle-dark px-4 pl-2 text-base font-normal leading-normal" placeholder="Buscar oficina ou serviço..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-3 px-4 py-3 overflow-x-auto whitespace-nowrap">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-4 shadow">
+<p class="text-white text-sm font-medium leading-normal">Todas</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Troca de Óleo</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Alinhamento</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Freios</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Motor</p>
+</button>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Oficinas em Destaque</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 px-4">
+<div class="bg-card-light dark:bg-card-dark rounded-lg overflow-hidden shadow-sm flex flex-col">
+<img class="w-full h-40 object-cover" data-alt="Close-up of a complex engine block" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLrQAz9OPoN2ISC21SMUOd2WlHg-V7N9qAYCSKX4vAkwOK7_IwzpKgmBP5EjKb4YE7vWAH9WA90-0GTbMHMfgVfXEbAP9hubrvOW2szHVS-H-R5jDmdoYfr-MxqSGRrVXG0Q3QCzvi3Qoq9UcSFI7Ij8evbEhn5wnE-7poFylFBp5s1OnxEdhUoHdg3pOpiSkKx9TG9eYSnUh1et-ya9koJ-0Cu0w63oqUjmRWOGrXMiI64UcAd2gsNQPHoL0RXM_CeQ2RVsPkrg"/>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="text-text-light dark:text-text-dark font-bold text-lg leading-tight mb-1 flex-grow">Oficina do Zé</h3>
+<p class="text-subtle-light dark:text-subtle-dark text-sm mb-2">Especialista em motores e injeção eletrônica.</p>
+<div class="flex items-center text-accent text-sm">
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star_half</span>
+<span class="text-subtle-light dark:text-subtle-dark text-xs ml-1">(4.5)</span>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg overflow-hidden shadow-sm flex flex-col">
+<img class="w-full h-40 object-cover" data-alt="Digital dashboard displaying OBD-II codes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf4Wh3FtWGt0Gpg3tCkdq2gnZZo6wvLgMboBeP7-UXqmqj14wJC5W9oBSyTaUhqfMzWpAcIBtP-c8CZ7LvvmKhzi3N5d4WwsvOhc1ToaO-3f_8kSrKW3eFZXvIZWPu5N21KrweRoGcW9XugRp8TvHeaiXtqDBYQhdK3zYQugrtJ7-CCWc0rUZktwuPKQtnqCXRQEO6GXqVVGAONcBxulFwjZcGCXqtdu11IIKE_Y2ZSnKfBJmG_EWWM8jf_X_iM0ggc2NJi7gXIA"/>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="text-text-light dark:text-text-dark font-bold text-lg leading-tight mb-1 flex-grow">Mamanguape Auto Center</h3>
+<p class="text-subtle-light dark:text-subtle-dark text-sm mb-2">Serviços completos de alinhamento e balanceamento.</p>
+<div class="flex items-center text-accent text-sm">
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="text-subtle-light dark:text-subtle-dark text-xs ml-1">(5.0)</span>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8">Artigos e Dicas Locais</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 px-4">
+<div class="bg-card-light dark:bg-card-dark rounded-lg overflow-hidden shadow-sm flex flex-col">
+<img class="w-full h-40 object-cover" data-alt="Steam coming from an overheated car engine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfwP9Ee_ZGvkPMxKpB07qMpOV8iYFtBi6D9Tm5WyI5ObKxtwnEJkifonw9akmIij7qtO0bK5RoQG5o-9qxL_AWw53G8rA1uCI1Emlx_ZUh5zJeJkqASRj-O3qWr1DoAGKw3XzWb2y3y9HGFVvD76Fhq1fv2r3Sq5oz_7oTdkKvE5luLUiq0bHV43TciBeYKAGv1UtM53GvJm_mry146BFE5koMm-RCFc6qF7J3jnBzE-y4FjxSaG9LRx26m9QDyZX4RpbiPG7ttg"/>
+<div class="p-4 flex flex-col flex-grow">
+<span class="text-primary text-xs font-bold uppercase pb-1">Manutenção</span>
+<h3 class="text-text-light dark:text-text-dark font-bold text-lg leading-tight mb-2 flex-grow">Como Evitar Superaquecimento no Clima Quente da Paraíba</h3>
+<p class="text-subtle-light dark:text-subtle-dark text-sm">Dicas essenciais para manter seu carro frio durante o verão.</p>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg overflow-hidden shadow-sm flex flex-col">
+<img class="w-full h-40 object-cover" data-alt="A close-up of a car's brake disc and caliper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl3P4jN6a-jyuKqrNQWTaRxBZPrduhnfWbxgDyBiLHjy5z0VtwD_DKghP2I1oo9pRS5XPxZjZ_zwGXjw346IbAS0CgiggCSoJn3dM0yIyiiSEDPYdM8t5K03b2Uz-oN2tyok5JkveO5Cda4vPvImeDYwpTJkPLc7-psDjDd1diMZa7L2fb3nfJCjBdJ8lriHsmI21Oj7ZSaNcQimRPUzMnUX9ZUwdY4KhpIyzpRdJiXZMrFYBet_Ox0YNxMpJbUcpW_c8tnxd71A"/>
+<div class="p-4 flex flex-col flex-grow">
+<span class="text-primary text-xs font-bold uppercase pb-1">Segurança</span>
+<h3 class="text-text-light dark:text-text-dark font-bold text-lg leading-tight mb-2 flex-grow">Quando Trocar as Pastilhas de Freio</h3>
+<p class="text-subtle-light dark:text-subtle-dark text-sm">Sinais de que está na hora de visitar uma oficina em Mamanguape.</p>
+</div>
+</div>
+</div>
+</main>
+<button class="fixed bottom-24 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-accent text-text-light shadow-lg hover:bg-accent/90 transition-colors">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-card-light/90 dark:bg-card-dark/90 backdrop-blur-sm border-t border-gray-200 dark:border-gray-700">
+<div class="flex justify-around h-16">
+<a class="flex flex-col items-center justify-center w-full text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Início</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full text-subtle-light dark:text-subtle-dark hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="text-xs font-medium">Oficinas</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full text-subtle-light dark:text-subtle-dark hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">article</span>
+<span class="text-xs font-medium">Artigos</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full text-subtle-light dark:text-subtle-dark hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="text-xs font-medium">Comunidade</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>
